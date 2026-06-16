@@ -1,0 +1,64 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    text-align: center;
+
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chose-cont{
+
+    height: 70vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;     
+    justify-content: space-around;
+
+}
+
+.comp-chose{
+    display: flex;
+    justify-content: center;
+    height: 30vh;
+}
+.user-chose{
+    display: flex;
+    justify-content: center;
+    height: 30vh;
+}
+
+.choices{
+
+    display: flex;
+    justify-content: space-evenly;
+    position: fixed;
+    width: 100%;
+    bottom: 0px;
+
+}
+
+.choice-img{
+
+    width: 20vw;
+    max-width: 20vh;
+
+}
+
+.choice-img:hover{
+    opacity: 0.5;
+    cursor: pointer;
+}
+.score{
+
+    font-size: 7vh;
+    font-weight: 100;
+    font-family: arial;
+
+}
